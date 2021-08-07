@@ -9,7 +9,7 @@ The library works with Java 8+, cost framework 1.0.1+
 ### Structure
 this class Used For create Log and store in implementation Project such ass kafka and etc.
 
-![Audit Structure](/images/audit.jpg "Audit Structure")
+[[/images/audit.jpg | "Audit Structure"]]
 
 
 ## Audit used For log and used the Log annotation in Framework for CrossCutting  Audit Project can log in File, Kafka ( used From Kafka client Project ) , Elastic search ( used From Elastic search client )
