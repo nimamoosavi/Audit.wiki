@@ -1,7 +1,7 @@
 #### This package is an interface of Audit Project that implement in Audit Project if you need to this project you must generate a bean From It in your Project and add the project To your Pom File
 
 ### Requirements
-The library works with Java 8+, cost framework 1.0.1+
+The library works with Java 8+, ladder framework 1.0.1+
 
 ## [FrameWork](https://github.com/nimamoosavi/core/wiki)
 
